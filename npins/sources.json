@@ -1,0 +1,57 @@
+{
+  "pins": {
+    "home-manager": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "nix-community",
+        "repo": "home-manager"
+      },
+      "branch": "release-25.11",
+      "submodules": false,
+      "revision": "0d02ec1d0a05f88ef9e74b516842900c41f0f2fe",
+      "url": "https://github.com/nix-community/home-manager/archive/0d02ec1d0a05f88ef9e74b516842900c41f0f2fe.tar.gz",
+      "hash": "16mcnqpcgl3s2frq9if6vb8rpnfkmfxkz5kkkjwlf769wsqqg3i9"
+    },
+    "lanzaboote": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "nix-community",
+        "repo": "lanzaboote"
+      },
+      "branch": "master",
+      "submodules": false,
+      "revision": "18e9e64bae15b828c092658335599122a6db939b",
+      "url": "https://github.com/nix-community/lanzaboote/archive/18e9e64bae15b828c092658335599122a6db939b.tar.gz",
+      "hash": "111q8fad06dp6rgxwzkvxpqndxgidvznd57s1mlisyw0n36v4bjc"
+    },
+    "nixpkgs": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "nixos",
+        "repo": "nixpkgs"
+      },
+      "branch": "nixos-25.11",
+      "submodules": false,
+      "revision": "7e495b747b51f95ae15e74377c5ce1fe69c1765f",
+      "url": "https://github.com/nixos/nixpkgs/archive/7e495b747b51f95ae15e74377c5ce1fe69c1765f.tar.gz",
+      "hash": "0m55ydfh22jzsqq4i685z2sdlpn0d6hd7cxrshkrqjd7rak6azh7"
+    },
+    "unstable": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "nixos",
+        "repo": "nixpkgs"
+      },
+      "branch": "nixpkgs-unstable",
+      "submodules": false,
+      "revision": "b86751bc4085f48661017fa226dee99fab6c651b",
+      "url": "https://github.com/nixos/nixpkgs/archive/b86751bc4085f48661017fa226dee99fab6c651b.tar.gz",
+      "hash": "0z1xwfdy3blm5n06lyabyjhadiy79rbm5z4kf309z85kg65mih3b"
+    }
+  },
+  "version": 5
+}
